@@ -7,9 +7,7 @@ Unlock the full power of organized academic life. Choose the version that fits y
 
 | Option | Link |
 | :--- | :--- |
-| **Complete Source Code + APK** | [🚀 Buy on Gumroad](https://gumroad.com/l/skedule-total) |
-| **Android APK Only** | [📱 Get the App](https://gumroad.com/l/skedule-apk) |
-| **Source Code Only (For Devs)** | [💻 Buy Source Code](https://gumroad.com/l/skedule-code) |
+| **Complete Source Code + Setup Guide + Proper Documentation to build your own App** | [🚀 Buy on Gumroad]([https://gumroad.com/l/skedule-total)](https://mayurmudoii.gumroad.com/l/Skedule) |
 
 ---
 
@@ -27,7 +25,7 @@ Everything stays on your device—**100% offline, 100% private.**
 *   **🔄 Daily Flexibility**: Modify specific days without affecting your master template.
 *   **📄 PDF Reports**: Generate professional attendance summaries for any date range.
 *   **📲 Shareable Schedules**: Generate a unique code to share your entire timetable with friends and classmates instantly.
-*   **🎨 Premium UI**: Modern, dark/light mode compatible design with smooth animations.
+*   **🎨 Premium UI**: Modern, light design.
 
 ---
 
@@ -39,9 +37,9 @@ Everything stays on your device—**100% offline, 100% private.**
   <img src="./assets/sub3.png" width="30%" />
 </div>
 <div align="center">
-  <img src="./assets/sub4.png" width="30%" />
-  <img src="./assets/sub5.png" width="30%" />
-  <img src="./assets/sub6.png" width="30%" />
+  <img src="./assets/sub1.png" width="30%" />
+  <img src="./assets/sub2.png" width="30%" />
+  <img src="./assets/sub3.png" width="30%" />
 </div>
 
 ---
@@ -59,7 +57,7 @@ Built with performance and scalability in mind:
 ## 🔐 Privacy Commitments
 *   **Zero Data Tracking**: We don't collect, see, or store your data.
 *   **No Accounts Needed**: Start using the app immediately after installation.
-*   **Fully Local**: No cloud APIs are used for your personal schedule.
+*   **Partial Local**: No cloud APIs are used for your personal schedule unless you want to share with your friends.
 
 ---
 
