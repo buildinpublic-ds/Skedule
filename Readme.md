@@ -37,9 +37,9 @@ Everything stays on your device—**100% offline, 100% private.**
   <img src="./assets/sub3.png" width="30%" />
 </div>
 <div align="center">
-  <img src="./assets/sub1.png" width="30%" />
-  <img src="./assets/sub2.png" width="30%" />
-  <img src="./assets/sub3.png" width="30%" />
+  <img src="./assets/sub4.png" width="30%" />
+  <img src="./assets/sub5.png" width="30%" />
+  <img src="./assets/sub6.png" width="30%" />
 </div>
 
 ---
